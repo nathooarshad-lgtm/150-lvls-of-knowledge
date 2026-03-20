@@ -1,0 +1,88 @@
+/* Base */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d0d1a;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Hidden utility */
+.hidden { display: none; }
+
+/* Main container */
+#app { width: 100%; max-width: 600px; padding: 20px; }
+
+/* Card layout */
+#game, #home, #result {
+  background: #111126;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #00f5ff55;
+  text-align: center;
+}
+
+/* Category badge */
+#questionText::before {
+  content: attr(data-category);
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #00f5ff;
+  font-weight: bold;
+}
+
+/* Question text */
+#questionText { font-size: 20px; margin-bottom: 20px; line-height: 1.4; }
+
+/* Buttons */
+button {
+  padding: 12px 20px;
+  margin: 10px 0;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 2px solid #00f5ff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background: #00f5ff10;
+  box-shadow: 0 0 10px #00f5ffaa;
+}
+
+/* Correct/Wrong */
+.correct { background: #00ff88 !important; border-color: #00ff88 !important; }
+.wrong { background: #ff4d4d !important; border-color: #ff4d4d !important; }
+
+/* Top bar: lives + score */
+.top-bar { display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 20px; font-size: 16px; }
+
+/* Progress bar */
+.progress {
+  height: 10px;
+  background: #22223a;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00f5ff, #ff00ff);
+  width: 0%;
+  transition: width 0.3s ease-in-out;
+}
+
+/* Result screen */
+#result h2 { font-size: 28px; margin-bottom: 15px; }
+#result p { font-size: 20px; margin-bottom: 20px; }
+
+/* Streak multiplier display */
+#streak { color: #ff0; font-weight: bold; }

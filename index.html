@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>150-Level Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- HOME SCREEN -->
+    <div id="home">
+      <h1>150 Levels of Knowledge</h1>
+      <p>Test your mind with a variety of categories. How far can you go?</p>
+      <button id="startBtn">START GAME</button>
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="game" class="hidden">
+      <div class="top-bar">
+        <span id="lives">❤️❤️❤️</span>
+        <span id="score">0</span>
+        <span id="streak"></span>
+      </div>
+
+      <div class="progress">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div id="questionCard">
+        <div id="questionText" data-category=""></div>
+        <div id="answers"></div>
+      </div>
+
+      <button id="nextBtn" class="hidden">Next Question →</button>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result" class="hidden">
+      <h2 id="resultTitle"></h2>
+      <p id="finalScore"></p>
+      <button id="restartBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
